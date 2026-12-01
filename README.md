@@ -134,7 +134,7 @@ conda create -n Wildfire_env python=3.8
 ```
 3. then install requirements.txt
 ```
-pip install requiremets.txt
+pip install -r requiremets.txt
 ```
 4. you will need Pytorch CUDA Enbaled to train the models on Nvidia GPU you can install it with this command
 ```
